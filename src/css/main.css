@@ -1,1 +1,51 @@
-/* Your CSS here. */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.info {
+  background-color: #22223b;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  width: 480px;
+}
+
+.info img {
+  height: 150px;
+  width: 150px;
+  display: block;
+  margin: 0 auto 20px auto;
+  border: 4px solid #000;
+}
+
+.info h1 {
+  font-size: 2.0rem;
+  margin-bottom: 0.2em;
+}
+
+.info h5 {
+  margin-top: 0em;
+  font-size: 1.0rem;
+  margin-bottom: 1em;
+}
+
+.info a {
+  margin-top: 0em;
+  font-size: 1.0rem;
+  color: white;
+  text-decoration: underline;
+  margin-bottom: 20px;
+  
+}
+
+.info p {
+  font-size: 1.0rem;
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 20px;
+}
